@@ -1,0 +1,1 @@
+// Copia aquí el contenido del archivo App.tsx que ves en la demo
